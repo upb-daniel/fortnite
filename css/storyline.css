@@ -1,0 +1,43 @@
+* {
+    scroll-snap-type: y proximity;
+    scroll-behavior: auto;
+}
+.image {
+    border-radius: 20px;
+    width: 640px;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+    
+    scroll-snap-type: y mandatory;
+}
+
+.chapter {
+    display: flex;
+    flex-direction: column;
+    /* /* justify-content: center; */
+    justify-content: center;
+    align-items: center; 
+    /* gap: 15px; */
+}
+
+.chapter .season {
+    /* min-height: 100vh; */
+    max-width: 640px;
+    scroll-snap-align: center;
+    scroll-snap-stop: always;
+}
+
+.chapter .season h2 {
+    font-size: 50px;
+}
+
+.chapter .season * {
+    font-size: 20px;
+}

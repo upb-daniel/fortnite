@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+    min-height: 100vh;
+    margin: 0;
+}
+
+#brand {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#brand img {
+    width: 200px;
+}
+
+#brand h1 {
+    font-family: "Barlow Condensed", sans-serif;
+    color: white;
+    font-weight: 900;
+    font-size: 90px;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+/* In small screen sizes, when the "Battle Royale" text overlaps,
+it takes more width than needed and breaks the positioning. */
+@media (max-width: 540px) {
+    #brand h1 {
+        max-width: min-content;
+    }
+}
+
+
+#central-navigation-links {
+    display: flex;
+    gap: 10px;
+}
+
+#central-navigation-links a {
+    font-weight: bolder;
+    text-decoration: none;
+    color: #ffffffa6;
+}
+
+#central-navigation-links a:hover {
+    color: #fff;
+}
+
+#background-montage-player {
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    margin-bottom: 10px;
+    margin-right: 10px;
+}
+
+#background-montage-player button {
+    outline: none;
+    border: none;
+    border-radius: 1rem;
+    background-color: #f7ff19;
+    color: black;
+    font-weight: bolder;
+    cursor: pointer;
+    font-size: 15px;
+    
+}
+
+#background-montage {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    width: 100%;
+    height: 100%;
+    filter: blur(10px);
+    transform: scale(1.1); 
+}
+
+#background-montage * {
+    width: 100%;
+    height: 100%;
+}
